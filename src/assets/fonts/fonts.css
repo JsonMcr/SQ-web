@@ -1,0 +1,46 @@
+/* src/assets/fonts/fonts.css */
+/*@font-face {*/
+/*    font-family: 'DIN';*/
+/*    src: url('./DIN-BlackAlternate.otf') format('opentype');*/
+/*    font-weight: 400;*/
+/*    font-style: normal;*/
+/*    font-display: swap;*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: 'DIN';*/
+/*    src: url('./DIN-Medium.otf') format('opentype');*/
+/*    font-weight: 500;*/
+/*    font-style: normal;*/
+/*    font-display: swap;*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: 'DIN';*/
+/*    src: url('./DIN-Bold.otf') format('opentype');*/
+/*    font-weight: 700;*/
+/*    font-style: normal;*/
+/*    font-display: swap;*/
+/*}*/
+
+/* 禁止文本选择 */
+.no-select {
+    -webkit-user-select: none; /* Chrome, Safari, Opera */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;     /* Internet Explorer/Edge */
+    user-select: none;         /* 标准语法 */
+}
+
+@font-face {
+    font-family: 'DIN';
+    src: url('./DIN-Bold.otf') format('opentype');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Source Han Sans CN';
+    src: url('./SourceHanSansCN-Regular.otf') format('opentype');
+    font-style: normal;
+    font-display: swap;
+}

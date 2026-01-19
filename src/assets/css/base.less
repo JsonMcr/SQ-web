@@ -1,0 +1,39 @@
+.el-overlay.is-message-box .el-overlay-message-box {
+  z-index: 999;
+}
+/* 全局loading遮罩层样式 */
+.el-loading-mask.is-fullscreen {
+    z-index: 999999 !important;
+}
+
+.el-loading-spinner {
+    z-index: 999999 !important;
+}
+
+// 核心容器
+.sqContainer {
+  margin: 15px;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 34px);
+  box-sizing: border-box;
+}
+
+// 宽度
+.w_200 {
+  width: 200px;
+}
+
+// 取消事件相应
+.noEvents {
+  pointer-events: none !important;
+}
+
+.el-popper {
+  font-size: 12px !important;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-drag: none;
+}

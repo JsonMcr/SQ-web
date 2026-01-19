@@ -1,0 +1,97 @@
+/* 现代简约滚动条 */
+.modern-scrollbar {
+    scrollbar-width: thin; /* Firefox */
+    scrollbar-color: #c1c1c1 #f5f5f5; /* Firefox */
+}
+
+.modern-scrollbar::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.modern-scrollbar::-webkit-scrollbar-track {
+    background: #f5f5f5;
+    border-radius: 4px;
+}
+
+.modern-scrollbar::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+    border: 2px solid #f5f5f5;
+}
+
+.modern-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+.modern-scrollbar::-webkit-scrollbar-thumb:active {
+    background: #888;
+}
+
+.modern-scrollbar::-webkit-scrollbar-corner {
+    background: #f5f5f5;
+}
+
+
+/* 圆角毛玻璃滚动条 */
+.glass-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(99, 102, 241, 0.6) rgba(243, 244, 246, 0.1);
+}
+
+.glass-scrollbar::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+.glass-scrollbar::-webkit-scrollbar-track {
+    background: rgba(243, 244, 246, 0.1);
+    border-radius: 6px;
+    backdrop-filter: blur(10px);
+}
+
+.glass-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.6);
+    border-radius: 6px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+    backdrop-filter: blur(10px);
+}
+
+.glass-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(99, 102, 241, 0.8);
+    background-clip: content-box;
+}
+
+.glass-scrollbar::-webkit-scrollbar-thumb:active {
+    background: rgba(79, 70, 229, 0.9);
+    background-clip: content-box;
+}
+
+/* 细线极简滚动条 */
+.thin-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #b0b0b1 transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 2px;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
+
+.thin-scrollbar::-webkit-scrollbar-thumb:active {
+    background: #6b7280;
+}
